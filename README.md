@@ -6,7 +6,7 @@ Sitio de Veredo: consultoría de LegalOps y LegalTech para áreas legales. Es HT
 
 - `index.html`: la página completa (estilos y script incluidos).
 - `img/`: capturas reales de la plataforma, con datos de demostración.
-- `video/`: video de la demo de gestión de contratos (`qlaro.mp4`) y su portada.
+- `video/`: videos del sitio (servicios, problema, diagnóstico y plataformas) con sus portadas.
 - `favicon.svg`: el símbolo q.
 
 ## Verlo en local
