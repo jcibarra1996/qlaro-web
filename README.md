@@ -1,6 +1,6 @@
 # Veredo · sitio web
 
-Sitio de Veredo: plataformas con IA para áreas legales. Es HTML, CSS y JavaScript estático, sin dependencias ni paso de compilación.
+Sitio de Veredo: consultoría de LegalOps y LegalTech para áreas legales. Es HTML, CSS y JavaScript estático, sin dependencias ni paso de compilación.
 
 ## Estructura
 
