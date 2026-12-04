@@ -1,12 +1,12 @@
 # Veredo · sitio web
 
-Sitio de Veredo: plataformas con IA para áreas legales. Es HTML, CSS y JavaScript estático, sin dependencias ni paso de compilación.
+Sitio de Veredo: consultoría de LegalOps y LegalTech para áreas legales. Es HTML, CSS y JavaScript estático, sin dependencias ni paso de compilación.
 
 ## Estructura
 
 - `index.html`: la página completa (estilos y script incluidos).
 - `img/`: capturas reales de la plataforma, con datos de demostración.
-- `video/`: video de la demo de gestión de contratos (`qlaro.mp4`) y su portada.
+- `video/`: videos del sitio (servicios, problema, diagnóstico y plataformas) con sus portadas.
 - `favicon.svg`: el símbolo q.
 
 ## Verlo en local
