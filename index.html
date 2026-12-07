@@ -193,12 +193,20 @@
      }
     ]
    },
-   "keywords": "CLM, LegalTech, herramientas legales, IA legal, IA jurídica, inteligencia artificial, IA en México, gestión de contratos, LegalOps"
+   "keywords": "LegalOps, consultoría LegalOps, operaciones legales, CLM, LegalTech, gasto legal, KPIs legales, herramientas legales, IA legal, IA jurídica, inteligencia artificial, IA en México, gestión de contratos, LegalOps"
   },
   {
    "@type": "FAQPage",
    "@id": "https://www.veredo.com.mx/#preguntas",
    "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es LegalOps?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la disciplina que se encarga de cómo opera el área legal: procesos, tecnología, datos, presupuesto y despachos externos, para que los abogados dediquen su tiempo al criterio jurídico. LegalTech es la tecnología con la que se logra: gestión de contratos (CLM), automatización de documentos, firma electrónica e IA."
+     }
+    },
     {
      "@type": "Question",
      "name": "¿Cuánto cuesta?",
@@ -392,6 +400,8 @@ a{color:var(--mandarina-text)}
 @media (min-width:760px){.hero-texto{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:32px}}
 @media (min-width:1000px){.hero-texto{padding-left:max(32px,calc((100vw - var(--max))/2 + 32px));padding-right:48px}}
 .hero .label{color:var(--mandarina-text)}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}
+.hero-eyebrow::before{content:"";width:8px;height:8px;background:var(--mandarina)}
 .hero-texto .lead b{color:var(--ink);font-weight:600}
 .acciones{display:flex;flex-wrap:wrap;gap:var(--s3)}
 .bloque{background:linear-gradient(135deg,var(--mandarina-light),var(--mandarina) 62%);display:grid;align-items:center;padding:32px max(20px,env(safe-area-inset-right,0px)) 32px max(20px,env(safe-area-inset-left,0px))}
@@ -849,8 +859,9 @@ button[aria-busy="true"]{opacity:.6;pointer-events:none}
   <!-- Hero -->
   <section class="hero" id="inicio" aria-labelledby="t-hero">
     <div class="hero-texto">
+      <p class="label hero-eyebrow">Consultoría de LegalOps y LegalTech</p>
       <h1 class="display-xl titular" id="t-hero"><span class="linea"><span>Lo legal,</span></span> <span class="linea"><span>sin vueltas.</span></span></h1>
-      <p class="lead hero-lead">Consultoría de LegalOps y LegalTech para áreas legales de empresa. Encontramos dónde se atora tu operación, implementamos la tecnología que hace falta y la operamos contigo hasta que tu equipo lo haga solo.</p>
+      <p class="lead hero-lead">Para direcciones jurídicas de empresa. Ordenamos cómo entra, se mide y se resuelve el trabajo legal, elegimos la tecnología que hace falta y la operamos contigo hasta que tu equipo lo haga solo.</p>
       <div class="acciones">
         <a class="btn btn-primario" href="#agenda">Agenda una llamada sin costo <svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
         <a class="btn btn-linea" href="#servicios">Ver qué hacemos</a>
@@ -913,7 +924,8 @@ button[aria-busy="true"]{opacity:.6;pointer-events:none}
           <p class="para muted">Para áreas legales que saben que algo no fluye, pero no tienen el dato de dónde ni cuánto cuesta.</p>
           <ul class="recibes">
             <li>Mapa del flujo actual: quién pide, quién aprueba, dónde se atora.</li>
-            <li>Línea base de tiempos, volumen y riesgo.</li>
+            <li>Línea base de tiempos, volumen, gasto y riesgo.</li>
+            <li>Nivel de madurez de LegalOps de tu área, disciplina por disciplina.</li>
             <li>Hoja de ruta priorizada: qué automatizar primero y por qué.</li>
           </ul>
           <a class="btn btn-linea" href="#diagnostico">Solicitar diagnóstico</a>
@@ -934,7 +946,7 @@ button[aria-busy="true"]{opacity:.6;pointer-events:none}
           <h3>Operación</h3>
           <p class="para muted">Para áreas legales sin un equipo de operaciones propio. Operamos el sistema contigo hasta que tu equipo lo haga solo.</p>
           <ul class="recibes">
-            <li>Tablero mensual de tiempos, volumen y riesgo.</li>
+            <li>Tablero mensual de KPIs legales: tiempos, volumen, gasto y riesgo.</li>
             <li>Ajuste de reglas, plantillas y flujos conforme crece la operación.</li>
             <li>Soporte al equipo legal y a las áreas que piden.</li>
           </ul>
@@ -1037,7 +1049,7 @@ button[aria-busy="true"]{opacity:.6;pointer-events:none}
         </div>
         <div class="paso-panel" role="tabpanel" id="mp-2" aria-labelledby="mt-2" tabindex="0" hidden>
           <div><h3>Medimos de dónde partimos.</h3><p>Sacamos la línea base de tiempos, volumen y riesgo con datos de tu operación. Sin ese dato no hay forma de saber si algo mejoró.</p></div>
-          <ul class="recibes"><li class="label" style="display:block;padding:0;border:0">Medimos</li><li><span><b>Tiempo de respuesta.</b> Días de la solicitud a la aprobación.</span></li><li><span><b>Volumen.</b> Solicitudes al mes por área.</span></li><li><span><b>Vueltas.</b> Revisiones antes de firmar.</span></li><li><span><b>Riesgo abierto.</b> Hallazgos y vencimientos sin atender.</span></li></ul>
+          <ul class="recibes"><li class="label" style="display:block;padding:0;border:0">Medimos</li><li><span><b>Tiempo de respuesta.</b> Días de la solicitud a la aprobación.</span></li><li><span><b>Volumen.</b> Solicitudes al mes por área.</span></li><li><span><b>Vueltas.</b> Revisiones antes de firmar.</span></li><li><span><b>Gasto legal.</b> Honorarios externos y costo por asunto.</span></li><li><span><b>Riesgo abierto.</b> Hallazgos y vencimientos sin atender.</span></li></ul>
         </div>
         <div class="paso-panel" role="tabpanel" id="mp-3" aria-labelledby="mt-3" tabindex="0" hidden>
           <div><h3>Automatizamos donde el dato lo justifica.</h3><p>Plantillas, ventanilla de solicitudes, gestión de contratos, flujos de aprobación e IA, cargados con las reglas de tu dirección jurídica. Migramos tu cartera actual.</p></div>
@@ -1057,13 +1069,16 @@ button[aria-busy="true"]{opacity:.6;pointer-events:none}
   <section class="sec sec-suave" id="soluciones" aria-labelledby="t-soluciones">
     <div class="wrap">
       <div class="cabeza rev">
-        <h2 class="display" id="t-soluciones">Lo que implementamos.</h2>
-        <p class="lead">Cada solución funciona sola o conectada con las demás, con la misma IA y la misma base.</p>
+        <h2 class="display" id="t-soluciones">Lo que cubre LegalOps.</h2>
+        <p class="lead">Las seis áreas que ordenamos en una dirección jurídica. Cada una se trabaja sola o junto con las demás.</p>
       </div>
       <div class="grupos">
-        <div class="grupo rev"><h3>Contratos</h3><ul><li>Gestión de contratos</li><li>Plantillas y generación de documentos</li><li>Revisión con IA</li><li>Firma electrónica</li><li>Vencimientos y renovaciones</li><li>Criterios de negociación</li></ul></div>
-        <div class="grupo rev"><h3>Corporativo</h3><ul><li>Expedientes corporativos</li><li>Poderes y representantes</li><li>Litigios y despachos externos</li></ul></div>
-        <div class="grupo rev"><h3>Gestión</h3><ul><li>Ventanilla única de solicitudes</li><li>Flujos de aprobación</li><li>Tableros legales</li><li>Capacitación en IA legal</li></ul></div>
+        <div class="grupo rev"><h3>Solicitudes</h3><ul><li>Ventanilla única para las áreas que piden</li><li>Clasificación y asignación por tipo y riesgo</li><li>Tiempos de respuesta acordados con el negocio</li></ul></div>
+        <div class="grupo rev"><h3>Contratos (CLM)</h3><ul><li>Plantillas y generación de documentos</li><li>Revisión con IA y criterios de negociación</li><li>Firma electrónica</li><li>Vencimientos y renovaciones</li></ul></div>
+        <div class="grupo rev"><h3>Despachos y gasto legal</h3><ul><li>Presupuesto del área legal</li><li>Propuestas de honorarios y facturación de despachos</li><li>Seguimiento de litigios y evaluación de despachos</li></ul></div>
+        <div class="grupo rev"><h3>Corporativo</h3><ul><li>Expedientes corporativos</li><li>Poderes y representantes</li><li>Datos de contrapartes validados</li></ul></div>
+        <div class="grupo rev"><h3>Métricas y datos</h3><ul><li>KPIs del área: tiempo de ciclo, volumen y costo por asunto</li><li>Tableros para la dirección y la junta</li><li>Gobierno y seguridad de la información legal</li></ul></div>
+        <div class="grupo rev"><h3>Tecnología y adopción</h3><ul><li>Selección de herramientas con criterios de tu operación</li><li>Integración con lo que ya usa tu empresa</li><li>Capacitación en IA legal y adopción del equipo</li></ul></div>
       </div>
       <p class="medida-linea rev">¿Tu proceso no está aquí? Lo mapeamos y lo construimos. <a href="#diagnostico">Cuéntanos tu caso</a></p>
     </div>
@@ -1132,6 +1147,7 @@ button[aria-busy="true"]{opacity:.6;pointer-events:none}
         <h2 class="display" id="t-preguntas">Lo que nos preguntan antes de empezar.</h2>
       </div>
       <div class="preguntas">
+        <details><summary>¿Qué es LegalOps?<svg class="ico" aria-hidden="true"><use href="#i-mas"/></svg></summary><p>Es la disciplina que se encarga de cómo opera el área legal: procesos, tecnología, datos, presupuesto y despachos externos, para que los abogados dediquen su tiempo al criterio jurídico. LegalTech es la tecnología con la que se logra: gestión de contratos (CLM), automatización de documentos, firma electrónica e IA.</p></details>
         <details><summary>¿Cuánto cuesta?<svg class="ico" aria-hidden="true"><use href="#i-mas"/></svg></summary><p>Depende del alcance. Después del diagnóstico te enviamos una propuesta con alcance, entregables y calendario.</p></details>
         <details><summary>¿Es un software o una consultoría?<svg class="ico" aria-hidden="true"><use href="#i-mas"/></svg></summary><p>Una consultoría de LegalOps. Primero entendemos cómo opera tu área legal y después implementamos la tecnología que haga falta: nuestras plataformas, las herramientas que ya usa tu empresa o algo construido a la medida.</p></details>
         <details><summary>¿Qué pasa con mi información si dejo de trabajar con ustedes?<svg class="ico" aria-hidden="true"><use href="#i-mas"/></svg></summary><p>Es tuya. Te entregamos toda tu información en formatos estándar y la eliminamos de nuestras plataformas cuando lo confirmes.</p></details>
@@ -1224,7 +1240,7 @@ button[aria-busy="true"]{opacity:.6;pointer-events:none}
     <div class="pie-grid">
       <div><svg class="logo" viewBox="0 0 349.9 74.5" role="img" aria-label="Veredo"><use href="#lockup"/></svg><p>Consultoría de LegalOps y LegalTech. Diseñamos, implementamos y operamos la parte operativa de tu área legal.</p></div>
       <div><h4>Servicios</h4><ul><li><a href="#servicios">Diagnóstico</a></li><li><a href="#servicios">Implementación</a></li><li><a href="#servicios">Operación</a></li></ul></div>
-      <div><h4>Soluciones</h4><ul><li><a href="#soluciones">Contratos</a></li><li><a href="#soluciones">Corporativo</a></li><li><a href="#soluciones">Gestión y datos</a></li></ul></div>
+      <div><h4>LegalOps</h4><ul><li><a href="#soluciones">Contratos (CLM)</a></li><li><a href="#soluciones">Despachos y gasto legal</a></li><li><a href="#soluciones">Métricas y tecnología</a></li></ul></div>
       <div><h4>Contacto</h4><ul><li><a href="#agenda">Agenda una llamada</a></li><li><a href="mailto:contacto@veredo.com.mx">contacto@veredo.com.mx</a></li></ul></div>
     </div>
     <svg class="pie-marca" viewBox="0 0 349.9 74.5" aria-hidden="true"><use href="#lockup"/></svg>
@@ -1383,7 +1399,8 @@ button[aria-busy="true"]{opacity:.6;pointer-events:none}
     [].slice.call(document.querySelectorAll('.titular .linea>span')).forEach(function(s){
       s.innerHTML=s.textContent.split(' ').map(function(w){return '<span class="palabra-h">'+w.split('').map(function(c){return '<span class="letra">'+c+'</span>'}).join('')+'</span>'}).join(' ');
     });
-    tl.from('.titular .letra',{yPercent:120,rotationX:-80,opacity:0,duration:1.1,stagger:.028,transformPerspective:600})
+    tl.from('.hero-eyebrow',{y:10,opacity:0,duration:.5,ease:'power2.out'})
+      .from('.titular .letra',{yPercent:120,rotationX:-80,opacity:0,duration:1.1,stagger:.028,transformPerspective:600})
       .from('.hero-texto .lead, .hero-texto .acciones',{y:16,opacity:0,duration:.6,stagger:.07,ease:'power2.out'},'-=.7')
       .from('.video-hero',{y:60,opacity:0,duration:1.1},.25)
       .from('.flota',{y:24,opacity:0,duration:.9,stagger:.2,clearProps:'transform'},.9);
